@@ -1,0 +1,65 @@
+body {
+    background-color: rgb(30,30,30);
+    font-family: "Luckiest Guy", cursive;
+    color: white;
+    display: flex;
+    margin: 0;
+}
+
+button {
+    background-color: transparent;
+    border: 2px solid white;
+    border-radius: 8px;
+    color: white;
+    font-family: "Luckiest Guy", cursive;
+    font-size: 24px;
+    margin: 10px 40px;
+    padding: 15px;
+}
+
+.reset-button {
+    background-color: rgb(167, 0, 0);
+    font-size: 16px;
+    padding: 8px;
+    margin-left: 60px;
+    margin-right: 60px;
+    margin-top: 30px;
+}
+
+.play-buttons {
+    padding-top: 40px;
+    width: 250px;
+    height: 92vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.result-info {
+    flex: 1;
+    border-left: 4px solid rgb(94, 232, 94);
+    padding-top: 50px;
+    padding-left: 50px;
+    position: relative;
+}
+
+.moves, .outcome, .counter {
+    margin-bottom: 20px;
+}
+
+.moves, .outcome {
+    font-size: 30px;
+}
+
+.counter {
+    font-size: 20px;
+    margin-top: 80px;
+}
+
+.credit {
+    color: #1f89df;
+    position: absolute;
+    right: 10px;
+    bottom: 10px;
+    font-family: 'Courier New', Courier, monospace;
+    border-bottom: 1px solid white;
+}
